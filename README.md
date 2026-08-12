@@ -1,6 +1,6 @@
 # csharp-api-integration-toolkit
 
-Week 17 of 42 — C#/.NET | Enterprise API Integration Toolkit
+C#/.NET | Enterprise API Integration Toolkit
 
 A NuGet-ready C# library providing typed, production-hardened HTTP clients for **ServiceNow**, **Jira**, and **PagerDuty** — the three APIs at the core of most enterprise AIOps and IT automation platforms.
 
